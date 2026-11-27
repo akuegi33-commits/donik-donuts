@@ -19,12 +19,11 @@ html,body{height:100%;font-family:'DM Sans',sans-serif;-webkit-font-smoothing:an
     overflow:hidden;
 }
 
-/* ── Kiri: panel hijau ── */
+/* ── Kiri: panel krem ── */
 .panel-left{
-    width:45%;
-    background: linear-gradient(145deg, #1a3d2b 0%, #2d6a45 50%, #1e4d32 100%);
+    width:38%;
+    background:#fdf6e3;
     display:flex;
-    flex-direction:column;
     align-items:center;
     justify-content:center;
     padding:48px;
@@ -32,142 +31,98 @@ html,body{height:100%;font-family:'DM Sans',sans-serif;-webkit-font-smoothing:an
     overflow:hidden;
 }
 
-/* dekorasi bulat blur */
-.panel-left::before{
-    content:'';
-    position:absolute;
-    width:400px; height:400px;
-    background:rgba(58,175,58,.18);
-    border-radius:50%;
-    top:-80px; left:-100px;
-    filter:blur(60px);
-}
-.panel-left::after{
-    content:'';
-    position:absolute;
-    width:300px; height:300px;
-    background:rgba(100,220,100,.12);
-    border-radius:50%;
-    bottom:-60px; right:-60px;
-    filter:blur(50px);
-}
-
-.panel-left .logo-wrap{
+.donut-illustration{
     position:relative;
     z-index:1;
-    text-align:center;
-    margin-bottom:36px;
-}
-
-.panel-left .tagline{
-    position:relative;
-    z-index:1;
-    text-align:center;
-}
-
-.panel-left .tagline h1{
-    font-family:'Instrument Sans',sans-serif;
-    font-size:34px;
-    font-weight:800;
-    color:#fff;
-    letter-spacing:-.5px;
-    line-height:1.15;
-    margin-bottom:10px;
-}
-
-.panel-left .tagline p{
-    font-size:14px;
-    color:rgba(255,255,255,.55);
-    line-height:1.6;
-    max-width:280px;
-    margin:0 auto;
-}
-
-.panel-left .features{
-    position:relative;
-    z-index:1;
-    margin-top:40px;
-    display:flex;
-    flex-direction:column;
-    gap:14px;
-    width:100%;
-    max-width:300px;
-}
-
-.feat-item{
     display:flex;
     align-items:center;
-    gap:12px;
-    background:rgba(255,255,255,.08);
-    border:1px solid rgba(255,255,255,.1);
-    border-radius:12px;
-    padding:12px 16px;
+    justify-content:center;
 }
 
-.feat-item .feat-ico{
-    width:36px; height:36px;
-    background:rgba(58,175,58,.3);
-    border-radius:9px;
-    display:flex; align-items:center; justify-content:center;
-    font-size:17px;
-    color:#6ee7b7;
-    flex-shrink:0;
-}
-
-.feat-item .feat-txt{
-    font-size:13px;
-    font-weight:600;
-    color:rgba(255,255,255,.85);
-}
-
-.feat-item .feat-sub{
-    font-size:11px;
-    color:rgba(255,255,255,.4);
-    margin-top:1px;
+/* SVG donut illustration */
+.donut-svg{
+    width:260px;
+    height:260px;
+    filter: drop-shadow(0 12px 32px rgba(0,0,0,0.12));
 }
 
 /* ── Kanan: form ── */
 .panel-right{
     flex:1;
-    background:#f8faf9;
+    background:#ffffff;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    padding:48px 60px;
+    position:relative;
+}
+
+.brand-top{
+    position:absolute;
+    top:28px;
+    left:0; right:0;
     display:flex;
     align-items:center;
     justify-content:center;
-    padding:48px 40px;
+    gap:9px;
+}
+
+.brand-top .brand-ico{
+    width:30px; height:30px;
+}
+
+.brand-top .brand-name{
+    font-family:'Instrument Sans',sans-serif;
+    font-weight:800;
+    font-size:15px;
+    color:#1a1a1a;
+    letter-spacing:.5px;
+    text-transform:uppercase;
+}
+
+.brand-top .brand-sub{
+    font-size:10px;
+    color:#888;
+    text-transform:uppercase;
+    letter-spacing:.8px;
+    display:block;
+    margin-top:-1px;
 }
 
 .form-box{
     width:100%;
-    max-width:400px;
+    max-width:420px;
 }
 
 .form-box .welcome{
+    text-align:center;
     margin-bottom:32px;
 }
 
 .form-box .welcome h2{
     font-family:'Instrument Sans',sans-serif;
-    font-size:26px;
+    font-size:24px;
     font-weight:800;
-    color:#111827;
-    letter-spacing:-.4px;
+    color:#1a1a1a;
+    letter-spacing:-.3px;
     margin-bottom:6px;
 }
 
 .form-box .welcome p{
     font-size:14px;
-    color:#6b7280;
+    color:#666;
 }
 
 .field{
-    margin-bottom:18px;
+    margin-bottom:16px;
 }
 
 .field label{
     display:block;
     font-size:13px;
-    font-weight:600;
-    color:#374151;
+    font-weight:500;
+    color:#555;
     margin-bottom:7px;
 }
 
@@ -177,31 +132,28 @@ html,body{height:100%;font-family:'DM Sans',sans-serif;-webkit-font-smoothing:an
     align-items:center;
 }
 
-.inp-wrap .ico{
-    position:absolute;
-    left:14px;
-    color:#9ca3af;
-    font-size:15px;
-    pointer-events:none;
-}
-
 .inp-wrap input{
     width:100%;
     height:46px;
-    padding:0 14px 0 42px;
-    border:1.5px solid #e5e7eb;
-    border-radius:10px;
+    padding:0 44px 0 14px;
+    border:1.5px solid #e0e0e0;
+    border-radius:8px;
     font-size:14px;
     font-family:inherit;
-    color:#111827;
-    background:#fff;
+    color:#1a1a1a;
+    background:#fafafa;
     transition:border-color .15s, box-shadow .15s;
     outline:none;
 }
 
+.inp-wrap input::placeholder{
+    color:#bbb;
+}
+
 .inp-wrap input:focus{
-    border-color:#3aaf3a;
-    box-shadow:0 0 0 3px rgba(58,175,58,.12);
+    border-color:#8b4513;
+    box-shadow:0 0 0 3px rgba(139,69,19,.08);
+    background:#fff;
 }
 
 .inp-wrap .eye-btn{
@@ -210,60 +162,64 @@ html,body{height:100%;font-family:'DM Sans',sans-serif;-webkit-font-smoothing:an
     background:none;
     border:none;
     cursor:pointer;
-    color:#9ca3af;
+    color:#aaa;
     font-size:15px;
     padding:4px;
     line-height:1;
     transition:color .15s;
 }
 
-.inp-wrap .eye-btn:hover{ color:#374151; }
+.inp-wrap .eye-btn:hover{ color:#555; }
 
-.remember-row{
+.extra-row{
     display:flex;
     align-items:center;
-    gap:8px;
+    justify-content:space-between;
     margin-bottom:24px;
 }
 
-.remember-row input[type="checkbox"]{
-    width:16px; height:16px;
-    accent-color:#3aaf3a;
-    cursor:pointer;
+.remember-wrap{
+    display:flex;
+    align-items:center;
+    gap:8px;
 }
 
-.remember-row label{
+.remember-wrap input[type="checkbox"]{
+    width:16px; height:16px;
+    accent-color:#7a3b1e;
+    cursor:pointer;
+    border-radius:4px;
+}
+
+.remember-wrap label{
     font-size:13px;
-    color:#6b7280;
+    color:#555;
     cursor:pointer;
 }
 
 .btn-login{
     width:100%;
     height:48px;
-    background:#1a3d2b;
+    background:#8b3a1e;
     color:#fff;
     border:none;
-    border-radius:11px;
+    border-radius:8px;
     font-size:15px;
     font-weight:700;
     font-family:'Instrument Sans',sans-serif;
     cursor:pointer;
     transition:background .15s, transform .1s;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    gap:8px;
-    letter-spacing:.1px;
+    letter-spacing:.5px;
+    text-transform:uppercase;
 }
 
-.btn-login:hover{ background:#276749; }
+.btn-login:hover{ background:#a0471e; }
 .btn-login:active{ transform:scale(.98); }
 
 .err-box{
     background:#fef2f2;
     border:1px solid #fecaca;
-    border-radius:10px;
+    border-radius:8px;
     padding:10px 14px;
     font-size:13px;
     color:#dc2626;
@@ -273,22 +229,33 @@ html,body{height:100%;font-family:'DM Sans',sans-serif;-webkit-font-smoothing:an
     gap:8px;
 }
 
-.footer-note{
+.footer-links{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
     margin-top:28px;
-    text-align:center;
-    font-size:12px;
-    color:#9ca3af;
+    padding-top:20px;
+    border-top:1px solid #f0f0f0;
 }
+
+.footer-links a{
+    font-size:12px;
+    color:#888;
+    text-decoration:none;
+    transition:color .15s;
+}
+
+.footer-links a:hover{ color:#555; }
 
 /* responsive */
 @media(max-width:768px){
     .wrap{flex-direction:column}
     .panel-left{display:none}
-    .panel-right{padding:32px 24px}
+    .panel-right{padding:80px 24px 32px}
     .form-box{max-width:100%}
 }
 @media(max-width:400px){
-    .panel-right{padding:24px 16px}
+    .panel-right{padding:70px 16px 24px}
     .btn-login{font-size:14px;height:44px}
 }
 </style>
@@ -296,61 +263,75 @@ html,body{height:100%;font-family:'DM Sans',sans-serif;-webkit-font-smoothing:an
 <body>
 <div class="wrap">
 
-    {{-- ── Panel Kiri ── --}}
+    {{-- ── Panel Kiri: Ilustrasi Donut ── --}}
     <div class="panel-left">
-        <div class="logo-wrap">
-            <svg width="90" height="90" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <circle cx="22" cy="22" r="22" fill="#d4522a"/>
-                <circle cx="22" cy="22" r="18" fill="#ffffff"/>
-                <circle cx="22" cy="22" r="11" fill="#f97316" stroke="#d4522a" stroke-width="1.5"/>
-                <circle cx="22" cy="22" r="5" fill="#ffffff"/>
-                <rect x="16" y="12" width="3" height="1.5" rx="0.75" fill="#ec4899" transform="rotate(-30 16 12)"/>
-                <rect x="26" y="13" width="3" height="1.5" rx="0.75" fill="#3b82f6" transform="rotate(20 26 13)"/>
-                <rect x="29" y="21" width="3" height="1.5" rx="0.75" fill="#22c55e" transform="rotate(-10 29 21)"/>
-                <rect x="26" y="29" width="3" height="1.5" rx="0.75" fill="#f59e0b" transform="rotate(40 26 29)"/>
-                <rect x="16" y="30" width="3" height="1.5" rx="0.75" fill="#ec4899" transform="rotate(-20 16 30)"/>
-                <rect x="12" y="22" width="3" height="1.5" rx="0.75" fill="#a855f7" transform="rotate(10 12 22)"/>
-                <text x="22" y="24.5" text-anchor="middle" font-family="Arial Black,sans-serif" font-weight="900" font-size="5.5" fill="#7c2d12">DONIK</text>
-                <text x="22" y="30.5" text-anchor="middle" font-family="Arial Black,sans-serif" font-weight="900" font-size="4" fill="#7c2d12">DONUTS</text>
+        <div class="donut-illustration">
+            {{-- Ilustrasi donut SVG dengan warna krem/coklat --}}
+            <svg class="donut-svg" viewBox="0 0 260 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Shadow -->
+                <ellipse cx="130" cy="230" rx="80" ry="14" fill="rgba(0,0,0,0.08)"/>
+
+                <!-- Donut body (ring) - coklat -->
+                <path d="M130 30 C190 30 240 80 240 130 C240 182 190 230 130 230 C70 230 20 182 20 130 C20 80 70 30 130 30 Z" fill="#5c2d0e"/>
+                <!-- Hole in center -->
+                <circle cx="130" cy="130" r="45" fill="#fdf6e3"/>
+
+                <!-- Glazing (lapisan atas krem/vanilla) -->
+                <path d="M130 42 C184 42 228 86 228 130 C228 174 184 218 130 218 C76 218 32 174 32 130 C32 86 76 42 130 42 Z" fill="#f0d9a0"/>
+                <!-- Hole cutout for glaze -->
+                <circle cx="130" cy="130" r="45" fill="#fdf6e3"/>
+
+                <!-- Sprinkles pink -->
+                <rect x="90" y="58" width="14" height="5" rx="2.5" fill="#e9748c" transform="rotate(-25 90 58)"/>
+                <rect x="155" y="62" width="14" height="5" rx="2.5" fill="#e9748c" transform="rotate(15 155 62)"/>
+                <rect x="185" y="95" width="14" height="5" rx="2.5" fill="#e9748c" transform="rotate(-40 185 95)"/>
+                <rect x="190" y="150" width="14" height="5" rx="2.5" fill="#e9748c" transform="rotate(30 190 150)"/>
+                <rect x="160" y="192" width="14" height="5" rx="2.5" fill="#e9748c" transform="rotate(-15 160 192)"/>
+                <rect x="105" y="202" width="14" height="5" rx="2.5" fill="#e9748c" transform="rotate(20 105 202)"/>
+                <rect x="58" y="175" width="14" height="5" rx="2.5" fill="#e9748c" transform="rotate(-35 58 175)"/>
+                <rect x="45" y="118" width="14" height="5" rx="2.5" fill="#e9748c" transform="rotate(10 45 118)"/>
+                <rect x="65" y="75" width="14" height="5" rx="2.5" fill="#e9748c" transform="rotate(40 65 75)"/>
+
+                <!-- Sprinkles extra small dots -->
+                <circle cx="118" cy="52" r="4" fill="#e9748c"/>
+                <circle cx="170" cy="72" r="4" fill="#e9748c"/>
+                <circle cx="207" cy="118" r="4" fill="#e9748c"/>
+                <circle cx="200" cy="168" r="4" fill="#e9748c"/>
+                <circle cx="140" cy="208" r="4" fill="#e9748c"/>
+                <circle cx="82" cy="198" r="4" fill="#e9748c"/>
+                <circle cx="45" cy="145" r="4" fill="#e9748c"/>
+                <circle cx="52" cy="92" r="4" fill="#e9748c"/>
+
+                <!-- Inner glaze highlight -->
+                <path d="M108 68 Q130 55 155 65 Q160 85 148 90 Q130 82 112 88 Q98 82 108 68Z" fill="rgba(255,255,255,0.35)"/>
             </svg>
-        </div>
-
-        <div class="tagline">
-            <h1>Donik Donuts</h1>
-            <p>Sistem kasir modern untuk bisnis donut Anda yang berkembang.</p>
-        </div>
-
-        <div class="features">
-            <div class="feat-item">
-                <div class="feat-ico"><i class="bi bi-lightning-charge-fill"></i></div>
-                <div>
-                    <div class="feat-txt">Kasir Cepat</div>
-                    <div class="feat-sub">Proses transaksi dalam hitungan detik</div>
-                </div>
-            </div>
-            <div class="feat-item">
-                <div class="feat-ico"><i class="bi bi-bar-chart-fill"></i></div>
-                <div>
-                    <div class="feat-txt">Laporan Real-time</div>
-                    <div class="feat-sub">Pantau penjualan kapan saja</div>
-                </div>
-            </div>
-            <div class="feat-item">
-                <div class="feat-ico"><i class="bi bi-qr-code-scan"></i></div>
-                <div>
-                    <div class="feat-txt">QRIS Terintegrasi</div>
-                    <div class="feat-sub">Terima pembayaran digital mudah</div>
-                </div>
-            </div>
         </div>
     </div>
 
-    {{-- ── Panel Kanan ── --}}
+    {{-- ── Panel Kanan: Form Login ── --}}
     <div class="panel-right">
+
+        {{-- Brand di atas --}}
+        <div class="brand-top">
+            <svg class="brand-ico" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="15" cy="15" r="15" fill="#5c2d0e"/>
+                <circle cx="15" cy="15" r="12" fill="#f0d9a0"/>
+                <circle cx="15" cy="15" r="6" fill="#5c2d0e"/>
+                <circle cx="15" cy="15" r="3" fill="#f0d9a0"/>
+                <circle cx="10" cy="9" r="1.5" fill="#e9748c"/>
+                <circle cx="20" cy="8" r="1.5" fill="#e9748c"/>
+                <circle cx="23" cy="16" r="1.5" fill="#e9748c"/>
+            </svg>
+            <div>
+                <span class="brand-name">Donik Donuts</span>
+                <span class="brand-sub">Sweets &amp; Treats</span>
+            </div>
+        </div>
+
         <div class="form-box">
             <div class="welcome">
-                <h2>Selamat datang</h2>
-                <p>Masuk ke akun Anda untuk melanjutkan</p>
+                <h2>Selamat Datang di Donik Donuts</h2>
+                <p>Silakan masuk ke akun Anda untuk melanjutkan</p>
             </div>
 
             @if($errors->any())
@@ -366,10 +347,9 @@ html,body{height:100%;font-family:'DM Sans',sans-serif;-webkit-font-smoothing:an
                 <div class="field">
                     <label for="email">Email</label>
                     <div class="inp-wrap">
-                        <i class="bi bi-envelope ico"></i>
                         <input type="email" id="email" name="email"
                                value="{{ old('email') }}"
-                               placeholder="nama@tehkota.com"
+                               placeholder="youremail@email.com"
                                required autofocus>
                     </div>
                 </div>
@@ -377,29 +357,28 @@ html,body{height:100%;font-family:'DM Sans',sans-serif;-webkit-font-smoothing:an
                 <div class="field">
                     <label for="password">Password</label>
                     <div class="inp-wrap">
-                        <i class="bi bi-lock ico"></i>
                         <input type="password" id="password" name="password"
-                               placeholder="Masukkan password"
+                               placeholder="••••••••••••"
                                required>
                         <button type="button" class="eye-btn" onclick="togglePwd()">
-                            <i class="bi bi-eye" id="eyeIco"></i>
+                            <i class="bi bi-eye-slash" id="eyeIco"></i>
                         </button>
                     </div>
                 </div>
 
-                <div class="remember-row">
-                    <input type="checkbox" id="remember" name="remember">
-                    <label for="remember">Ingat saya di perangkat ini</label>
+                <div class="extra-row">
+                    <div class="remember-wrap">
+                        <input type="checkbox" id="remember" name="remember">
+                        <label for="remember">Ingat Password</label>
+                    </div>
                 </div>
 
-                <button type="submit" class="btn-login">
-                    <i class="bi bi-box-arrow-in-right"></i>
-                    Masuk
-                </button>
+                <button type="submit" class="btn-login">Login</button>
             </form>
 
-            <div class="footer-note">
-                &copy; {{ date('Y') }} Donik Donuts. All rights reserved.
+            <div class="footer-links">
+                <a href="#">Hubungi Kami</a>
+                <a href="#">Kebijakan Privasi</a>
             </div>
         </div>
     </div>
@@ -412,10 +391,10 @@ function togglePwd() {
     var ico = document.getElementById('eyeIco');
     if (inp.type === 'password') {
         inp.type = 'text';
-        ico.className = 'bi bi-eye-slash';
+        ico.className = 'bi bi-eye';
     } else {
         inp.type = 'password';
-        ico.className = 'bi bi-eye';
+        ico.className = 'bi bi-eye-slash';
     }
 }
 </script>
